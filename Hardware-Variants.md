@@ -4,7 +4,7 @@ Expanding the hardware that Pico-Timecode supports, this time the ability to dis
 on a pair of I2C LED modules to form a Digi-Slate. Switches detect when the slate is 'clapped' and/or
 rotated (for tail slating).
 
-![14-seg or 7-seg displays](docs/pics/7seg-blur.png)
+![14-seg or 7-seg displays](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/7seg-blur.png)
 
 The `pico_slate.py` script uses a full size Pico with the 'Rev-1' board, or can be run on a 'naked' Pico to demo it. I plan
 to port the code into the 'PT Thrifty' code...
@@ -14,7 +14,7 @@ to port the code into the 'PT Thrifty' code...
 Even lower cost that the original Pico based board, PT-Thrify is based around the WaveShare RP2040_Zero 
 board and has a minimal UI of just one button and one LED. More details [here](docs/PT-Thrifty.md).
 
-![PT-Thrifty PCB](docs/pics/PT_Thrifty_PCB.JPG)
+![PT-Thrifty PCB](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/PT_Thrifty_PCB.JPG)
 
 We also have a 'New Timer' mechanism which is more reliable than using timers after the PIOs cause 
 interrupts. Expect a new release towards the end of summer....
@@ -29,7 +29,7 @@ XTAL on the Pico is not temperature stable enough. A few degrees of temperate ch
 the [calibration](https://github.com/mungewell/pico-timecode/blob/main/docs/Calibration.md) off, which
 will result in the timecode eventually drifting off.
 
-![Rev-1 Board Assembled](docs/pics/first_board.jpg)
+![Rev-1 Board Assembled](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/first_board.jpg)
 
 I have designed the first revision of hardware to be flexible, with the intent of being used
 in multiple ways and with different 'Pico Boards'. The [schematic](hardware/output/schematic.pdf)
@@ -37,8 +37,6 @@ will show you how simple it is.
 
 There is a fair bit of testing, and we'll need to select the optimum components. But did I say
 that it WORKS!!! :-)
-
-![Render of Rev1](hardware/output/rev1-render.png)
 
 The code now contains a 'calibrate' mode, where the incoming RX LTC is monitored and the XTAL
 frequencies are adjusted to match. The stock XTAL can be used in the short term for testing/etc,
@@ -71,7 +69,7 @@ The first 5 are from other projects, which I use permissively under their own li
 
 I created a sub-directory for the 'libs' to clarify that they are not really part of this project.
 
-![Save to Pico](docs/pics/save_to_pico.PNG)
+![Save to Pico](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/save_to_pico.PNG)
 
 The `pico_timecode.py` script is also self contained for use without a display, ie can be used on 
 its own on a 'bare' Pico board.
