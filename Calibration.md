@@ -9,7 +9,7 @@ What make it special is the fact that this counter needs to keep very accurate t
 the stock XTAL is... let's just say 'budget optimized'. It has two big problems, first is the accuracy of the 12MHz output and then second is the stability over
 time/temperaure.
 
-The frequency of the XTAL is multiplied up to a CPU clock of 120MHz, and then this is divided down (according to the specified frame rate) so that the PIO
+The frequency of the XTAL is multiplied up to a CPU clock of 180MHz, and then this is divided down (according to the specified frame rate) so that the PIO
 blocks are clocked 32 times for each bit in the LTC stream (80bits per frame).
 
 ![Computation of the PIO clock frequencies](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/clockdiv_values.png)
