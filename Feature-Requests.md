@@ -25,3 +25,13 @@ Note: this would only be 'valid' for integer FPS (30, 25, 24) and none-drop fram
 ### Sync from GPS - under review
 
 ### 50 and 60 fps
+
+Does this also need 59.96, drop-frame, etc?
+
+### Bigger LEDs
+
+This should be a simple change:
+https://smittytone.net/docs/ht16k33_segmentbig.html
+
+This would be more complicated:
+https://smittytone.net/docs/ht16k33_matrix.html
