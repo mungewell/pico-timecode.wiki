@@ -8,7 +8,7 @@ Page to document requests, and assess whether they are achievable
 
 Unfortanately due to the project architecture this is not possible. The CPU has no direct control, or knowledge, of the precise timing of the LTC output.
 
-### PT-Thrifty: Better quality LTC output - In progress
+### PT-Thrifty: Better quality LTC output - prototype Rev3 PCB out for production
 
 PT-Thrifty functions OK, but could be better. The (very cheap) implementation 'looks' a little odd with some recorders. I plan to add an additional Op-Amp in the next PCB design
 
