@@ -23,3 +23,5 @@ We may be able to achieve, but I suggest that we use an incoming 1PPS from the R
 Note: this would only be 'valid' for integer FPS (30, 25, 24) and none-drop frame. The others have weird timing wrt a wall-clock.
 
 ### Sync from GPS - under review
+
+### 50 and 60 fps
