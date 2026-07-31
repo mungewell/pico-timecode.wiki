@@ -6,7 +6,9 @@ Page to document requests, and assess whether they are achievable
 
 ### WiFi/BT Jam - No
 
-Unfortanately due to the project architecture this is not possible. The CPU has no direct control, or knowledge, of the precise timing of the LTC output.
+Unfortunately due to the project architecture this is not possible. The CPU has no direct control, or knowledge, of the precise timing of the LTC output.
+
+*It might be possible to offer some WiFi interface to the configuration, ie changing FPS without the using the on-device menu or connecting a USB cable.*
 
 ### PT-Thrifty: Better quality LTC output - prototype Rev3 PCB out for production
 
