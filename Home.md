@@ -6,11 +6,11 @@ Welcome to the 'pico-timecode' wiki!
 
 _LTC Timecode is used in the TV/Movie industry as a way to synchronize video and audio recordings, which offers improvements in workflow and (most importantly) decreases overall editing time._
 
-This technology has been implemented in 2 custom PCBs; firstly the (now renamed) 'PT-Papa' board based around the Raspberry Pico board, with Waveshare OLED screen module and input/output connectors.
+This technology has been implemented in 2 custom PCBs; firstly the (now renamed) '**PT-Papa**' board based around the Raspberry Pico board, with Waveshare OLED screen module and input/output connectors.
 
 !['PT-Papa' board](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/first_board.jpg)
 
-Secondly with the 'PT-Thrifty' board based around the Waveshare RP2040-Zero. 'PT-Thrifty' aims to be the **lowest cost timecode device** (less than $25 per device) to make LTC accessible to DIY/budget film-makers, and thus it uses a minimum of components. It has a UI with single button and RGB LED, the control of the device is achieved by navigating through a [map](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/PT_Thrifty_UI.png) of states. 
+Secondly with the 'PT-Thrifty' board based around the Waveshare RP2040-Zero. '**PT-Thrifty**' aims to make LTC accessible to DIY/budget film-makers, and thus it uses a minimum of components. It has a UI with single button and RGB LED, the control of the device is achieved by navigating through a [map](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/PT_Thrifty_UI.png) of states. 
 
 !['PT-Thrifty' board](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/PT_Thrifty_PCB.JPG)
 
