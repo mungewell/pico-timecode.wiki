@@ -6,18 +6,28 @@ Welcome to the 'pico-timecode' wiki!
 
 _LTC Timecode is used in the TV/Movie industry as a way to synchronize video and audio recordings, which offers improvements in workflow and (most importantly) decreases overall editing time._
 
-This technology has been implemented in 2 custom PCBs; firstly the (now renamed) 'pt-papa' board based around the Raspberry Pico board, with Waveshare OLED screen module and input/output connectors.
+This technology has been implemented in 2 custom PCBs; firstly the (now renamed) 'PT-Papa' board based around the Raspberry Pico board, with Waveshare OLED screen module and input/output connectors.
 
-!['pt-papa' board](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/first_board.jpg)
+!['PT-Papa' board](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/first_board.jpg)
 
-Secondly with the 'pt-thrifty' board based around the Waveshare RP2040-Zero. 'pt-thrifty' aims to be the **lowest cost timecode device** (less than $25 per device) to make LTC accessible to DIY/budget film-makers, and thus it uses a minimum of components. It has a UI with single button and RGB LED, the control of the device is achieved by navigating through a [map](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/PT_Thrifty_UI.png) of states. 
+Secondly with the 'PT-Thrifty' board based around the Waveshare RP2040-Zero. 'PT-Thrifty' aims to be the **lowest cost timecode device** (less than $25 per device) to make LTC accessible to DIY/budget film-makers, and thus it uses a minimum of components. It has a UI with single button and RGB LED, the control of the device is achieved by navigating through a [map](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/PT_Thrifty_UI.png) of states. 
 
-![render of 'pt-thrifty' board](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/PT_Thrifty_PCB.png)
+!['PT-Thrifty' board](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/PT_Thrifty_PCB.JPG)
 
 There are some demonstrations of 'pt-thrifty' here:
 https://www.youtube.com/playlist?list=PL1t1GwpUNc-VbEAXxscaxrPQlrt16c4yX
 
 As the project is Open-Source it's intended to be customized for other implementations.
+
+# Budget
+
+This is a **low cost** project, but obviously cost is a factor of the implemented features. PT-Thrifty aims to be the **lowest possible cost**, and in the minimum form can be built for under $25!
+
+* RP2040-Zero 'control' board : **$3-$5**
+* PT-Thrifty 'interface' PCB : **$5**
+* PT-Thrifty components and replacement TCXO : **$15**
+
+You can also add displays (OLED or 7/14-segment LED), batteries, enclosures, etc...
 
 # Code
 
