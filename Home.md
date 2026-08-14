@@ -45,3 +45,21 @@ The accuracy of the LTC Timecode is derived from the accuracy of the XTAL used o
 The TCXO will meet the desired spec of **less than 1/2frame drift in 8hours of operation**.
 
 Further more 'pico-timecode' can be calibrated against a 'know good' time source, though this is not strictly needed. 
+
+# Working with LTC/Timecode files
+
+Once you have recorded your audio and video files, they will likely only have LTC in the audio tracks. The professional video editors (Premier Pro and DaVinci) have in-built tools for synchonizing with LTC.
+
+There are also some (commercial) stand-alone applications which might be of interest.
+
+* Tentacle Timecode Tool : https://tentaclesync.com/downloads
+* Sidus TC Link : https://www.sidus.link/sidusTc/software
+
+For the Open-Source enthusiasts.
+
+* https://github.com/x42/ltc-tools
+* https://github.com/arikrupnik/ltcsync
+
+_I even found reference that someone was working on LTC capability for FFMPEG_:
+https://git.sr.ht/~jmaibaum/ffmpeg/commit/86286f59426090d618f6badc90fbc532b0e404dc
+ 
