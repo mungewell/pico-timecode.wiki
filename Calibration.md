@@ -13,7 +13,7 @@ That said, both 'PT-Papa' and 'PT-Thrifty' have the ability to calibrate to inco
 Calibration values are an offset from the nominal/ideal divider needed to clock the PIO state-machines. Each frame rate needs to be calibrated separately.
 
 The `check_calibration.py` script reverses the calibration into a calculated value of what the boards XTAL must be (assuming 
-RX is 100% accruate). Here we can see that there's not much difference in these calibrated values
+RX is 100% accurate). Here we can see that there's not much difference in these calibrated values
 ```
 -8.0:
 Checking 30.0 fps
@@ -30,7 +30,11 @@ Calculated XTAL freq 12000255.0
 
 ## Absolute Calibration
 
-The above process is matching the LTC rate to another device, I am investigating how to do a 'absolute calibration' which likely would be with some lab equipment, or against a high quality GPS.
+The above process is matching the LTC rate to another device, but takes some time to run.
+
+I am investigating how to do a 'absolute calibration' which likely would be with some lab equipment, or against a high quality GPS.
+
+Another possibility would be to use the additional PIO blocks on a RP2350, generate a Word-Clock (ie 48KHz) output and compare this with a known source. 
 
 ## Acceptable drift/accuracy
 
