@@ -89,6 +89,7 @@ we are Jamming to received LTC.
 ## tx_raw_value
 
 A very simple 'loop-back' which uses the FIFOs to track which output frame is in process. The CPU
-writes the 'raw' Timecode value (in time with the LTC bit-stream), and this is read back in the ISR.
+writes the 'raw' Timecode value (in time with the LTC bit-stream), and this is read back in the CPU 
+interrupt service routine (when the LTC frame output completes).
 
 This is a 'cheap' way to count the TX frames out of the device. 
