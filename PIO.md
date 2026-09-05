@@ -39,32 +39,33 @@ Triggers start up, either automatically or from a pin. This sends IRQ to all of 
 machines so that they start in unison. All of the PIO run at the same clock rate, which
 (at preset) is 16x the LTC bit clock.
 
-Although they run at the same clock speed, the RX machines are not nessecarily synchronised 
+Although they run at the same clock speed, the RX machines are not necessarily synchronized 
 with the TX machines.
 
-## blink_led
+## shift_led_irq_1x or shift_led_irq_4x
 
-The FIFO for this PIO is used to determine whether or not to flash the LED. The low 16bits
-is a count representing the whole LTC frame, and the upper 16bits is a count of how long
-(if at all) the LED blinks for.
+The FIFO for this PIO is used to determine whether or not to flash the LED.
 
-This PIO code loops precisely every frame. The very first cycle is slightly longer to align 
-the blink with start of the following frames - as for the very first frame we send Sync word 
-before data.
+The blink pattern (typically 'on' for 1/2 frame, 'off' for rest) is described by a sequence of bits
+in a shift pattern, which is clocked out through the duration of the frame.
 
+The 2nd (alternative) version is used for assisting MTC output, which needs a 'quarter clock' for
+the midi data. This uses the secondary LED output for this purpose.
 
 ## buffer_out
 
-The FIFO for this PIO contains the bit data for the LTC frame, it is precomputed by the Python
-code and pushed into the FIFO as alternatively two and three 32bit words.
+The FIFO for this PIO contains the bit data for the LTC frame, it is pre-computed by the Python
+code and pushed into the FIFO as alternatively 2x and 3x 32bit words.
 
-The PIO code just plays out this 'raw' bit stream, with the rate determined by the division of
+The PIO code just plays out this bit stream, with the rate determined by the fractional division of
 the CPU clock.
 
+## encode_dmc and encode_dmc2
 
-## encode_dmc
+Takes the bit stream and 'modulates' it into LTC stream (Differential Manchester Encoding).
 
-Takes the 'raw' bit stream and 'modulates' it into LTC stream (Differential Machester Encoding).
+The alternate version outputs 2 parallel outputs, which are used on PT-Thrifty as differential outputs
+and as a 'cheap' way to generate a low voltage output without the need for a programmable op-amp.
 
 ## decode_dmc
 
@@ -85,4 +86,9 @@ two 32bit words. *It does not send Sync word to FIFO.*
 It also sends a sync pulse on it's output pin, this is used to trigger the TX machine(s) when 
 we are Jamming to received LTC.
 
+## tx_raw_value
 
+A very simple 'loop-back' which uses the FIFOs to track which output frame is in process. The CPU
+writes the 'raw' Timecode value (in time with the LTC bit-stream), and this is read back in the ISR.
+
+This is a 'cheap' way to count the TX frames out of the device. 
