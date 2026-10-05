@@ -6,8 +6,10 @@ rotated (for tail slating).
 
 ![14-seg or 7-seg displays](https://github.com/mungewell/pico-timecode/blob/main/docs/pics/7seg-blur.png)
 
-The `pico_slate.py` script uses a full size Pico with the 'Rev-1' board, or can be run on a 'naked' Pico to demo it. I plan
-to port the code into the 'PT Thrifty' code...
+The `pico_slate.py` script uses a full size Pico with the 'Rev-1' board, or can be run on a 'naked' Pico to demo it. The 7-segment code is now included within the 'PT Thrifty' code... and enabled via the `libs/config.py` file.
+
+A video demo of the PT-Thrifty 'digi-slate':
+- https://www.youtube.com/watch?v=2LTr7OHFoa8&list=PL1t1GwpUNc-VbEAXxscaxrPQlrt16c4yX&index=10
 
 # PT-Thrifty
 
@@ -88,7 +90,7 @@ If you make a device to sell, please send me a sample to test (and promote).
 
 It's fair to say that this task should be far above a $1 MCU (chip).
 
-All of the LTC decoding is done in the PIO blocks, each has it's own task. Communincation
+All of the LTC decoding is done in the PIO blocks, each has it's own task. Communication
 between the PIO is via their in/out pins, and with interrupts. 
 
 The `pico_timecode.py` script just needs to monitor the FIFOs, to keep them feed or emptied.
