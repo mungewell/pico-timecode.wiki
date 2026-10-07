@@ -20,6 +20,16 @@ PT-Thrifty functions OK, but could be better. The (very cheap) implementation 'l
 
 One side-effect of this is that we can output LTC which simultaneously receiving LTC. This would be useful in the Sony-MI implementation, where PT-Thrifty is connected to the hot-shoe of a camera.
 
+### WordClock and/or Genlock
+
+The PIO on the RP2040 is completely full, but the RP2350 adds another block of 4 PIO engines. This could be used for additional output(s).
+
+A 48KHz (or similar) WordClock, locked to the framerate of the LTC, should be simple. It may be possible to create a 'black burst' video pattern, or maybe a tri-level signal... but this would be considerably harder. PIO can stream data via DMA, so perhaps it can just play out a previously 'rendered' image (including the sync portions).
+
+### Digital Audio output to Sony Multi-Interface Hot-Shoe
+
+In the investigations around Sony MI (https://github.com/mungewell/pico-timecode/issues/7) we determined that some cameras can ONLY take a digital audio feed. It's not know what format that this takes, but (like above) maybe something can be rendered using the addition PIO of a RP2350.
+
 
 ## Firmware Modifications
 
@@ -36,6 +46,9 @@ Note: this would only be 'valid' for integer FPS (30, 25, 24) and none-drop fram
 Found some links to suggest how the higher framerates are encoded into re-purposed bits within the LTC frame. Still a 'future' consideration.
 
 Does this also need 59.96, drop-frame, etc?
+
+I found some explanation of how to encode the high framerates, but this might be problematic.
+- https://github.com/macswg/timecode_greenalyzer/issues/75
 
 ### Bigger LEDs
 
