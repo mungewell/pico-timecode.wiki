@@ -37,12 +37,12 @@ userbits = {
 Notes:
 - `Date` is ST-309 format, the trailing `[+-]0000` is offset from UTC. It doesn't set the Daylight savings bit.
 
-# hwconfig
+# pt_papa
 
-Settings specific to 'PT-Papa', I will likely rename this section soon.
+Settings specific to 'PT-Papa'.
 
 ```
-hwconfig = {
+pt_papa = {
     'startmode' : ['Run', ['Run', 'Monitor', 'Jam']],
     'display'   : ['Pico1.3', ['None', 'Pico1.3', 'SSD1306']],
     'board'     : ['Rev1', ['None', 'Rev1']],
